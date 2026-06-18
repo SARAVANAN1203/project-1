@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Movie Ticket Booking System</h1>
+    <div class="login-box">
+        <h2>Login</h2>
+
+        <input type="email" id="email" placeholder="Email">
+
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div class="movie-box">
+        <h2>Available Movies]</h2>
+
+        <ul id="movieList"></ul>
+
+        <button onclick="loadMovies()">Load Movies</button>
+    </div>
+
+    <div class="booking-box">
+        <h2>Book Seats</h2>
+
+        <input type="text"
+               id="seatIds"
+               placeholder="Enter Seat IDs (1,2,3)">
+        <button onclick="bookSeats()">
+            Book Ticket
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
